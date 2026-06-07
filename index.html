@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meeting Cost Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Meeting Cost Calculator</h1>
+    <p class="subtitle">What is this meeting actually costing you?</p>
+
+    <!-- Inputs -->
+    <div class="field">
+      <label for="attendees">Number of attendees</label>
+      <input type="number" id="attendees" min="0" step="1" value="5" />
+    </div>
+
+    <div class="field">
+      <label for="rate">Average hourly rate ($)</label>
+      <input type="number" id="rate" min="0" step="1" value="100" />
+    </div>
+
+    <div class="field">
+      <label for="minutes">Meeting length (minutes)</label>
+      <input type="number" id="minutes" min="0" step="1" value="60" />
+    </div>
+
+    <div class="field">
+      <label for="prepPeople">People needed to prepare</label>
+      <input type="number" id="prepPeople" min="0" step="1" value="0" />
+    </div>
+
+    <div class="field">
+      <label for="prepMinutes">Preparation time (minutes)</label>
+      <input type="number" id="prepMinutes" min="0" step="1" value="0" />
+    </div>
+
+    <!-- Outputs -->
+    <div class="results">
+      <div class="result">
+        <span class="result-label">Total cost</span>
+        <span class="result-value" id="totalCost">$0.00</span>
+      </div>
+      <div class="result">
+        <span class="result-label">Cost per minute</span>
+        <span class="result-value" id="costPerMinute">$0.00</span>
+      </div>
+    </div>
+
+    <!-- Verdict -->
+    <p class="verdict" id="verdict">Enter some numbers to see the cost.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

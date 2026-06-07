@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Environment / secrets
+.env
+.env.local
+
+# Editor cruft
+.vscode/
+.idea/
+*.swp
